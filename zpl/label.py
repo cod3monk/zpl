@@ -259,7 +259,7 @@ class Label:
         """Run script previously loaded by saveFormat.
 
         *filename* is the name referenced in saveFormat"""
-        self.code += "^XF%s^FS"
+        self.code += "^XF%s^FS" % filename
 
     def write_field_number(self, number, name=None, char_height=None, char_width=None, font='0',
                            orientation='N', line_width=None, max_line=1, line_spaces=0,
